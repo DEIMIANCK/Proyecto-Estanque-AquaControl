@@ -16,7 +16,9 @@
 
 ## 2. Esquema de conexiones
 
-El diagrama de conexión del prototipo se encuentra en `docs/esquema_conexiones.jpg`.
+El diagrama de conexión del prototipo se encuentra en `Wokwi+Esquema/Esquema.png`.
+
+![Esquema de conexiones de AquaControl](Wokwi%2BEsquema/Esquema.png)
 
 | Pin ESP32 | Componente | Observación | 
 | ----- | ----- | ----- | 
