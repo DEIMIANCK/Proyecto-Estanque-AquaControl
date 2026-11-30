@@ -1,0 +1,42 @@
+# Android Studio / Gradle
+*.iml
+.gradle/
+.idea/
+local.properties
+captures/
+.externalNativeBuild/
+.cxx/
+build/
+
+# Compilados e instalables
+*.apk
+*.aab
+*.ap_
+*.dex
+# EXCEPCION: el APK instalable de la entrega SI se sube (carpeta APK/)
+!APK/*.apk
+
+# Claves y credenciales
+*.jks
+*.keystore
+secrets.h
+secrets.properties
+.env
+google-services.json
+
+# Plantillas de ejemplo (sin credenciales reales)
+!secrets.h.example
+!local.properties.example
+
+# Arduino / PlatformIO
+.pio/
+.vscode/
+*.elf
+*.bin
+*.hex
+
+# Sistema operativo y temporales
+.DS_Store
+Thumbs.db
+*.tmp
+*.bak
