@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "author": "Leandro Reyes - AquaControl",
+  "editor": "wokwi",
+  "parts": [
+    { "type": "board-esp32-devkit-c-v4", "id": "esp", "top": 48, "left": -129.56, "attrs": {} },
+    {
+      "type": "wokwi-hc-sr04",
+      "id": "ultrasonic1",
+      "top": -113.7,
+      "left": 63.1,
+      "attrs": { "distance": "2" }
+    },
+    {
+      "type": "wokwi-neopixel-matrix",
+      "id": "rgb1",
+      "top": 172.8,
+      "left": 96,
+      "attrs": { "rows": "2", "cols": "2" }
+    }
+  ],
+  "connections": [
+    [ "esp:5V", "ultrasonic1:VCC", "red", [ "h-19.05", "v-345.6", "h240" ] ],
+    [ "esp:5", "ultrasonic1:TRIG", "green", [ "h57.6", "v-134.4", "h67.2" ] ],
+    [ "esp:18", "ultrasonic1:ECHO", "blue", [ "h76.8", "v-124.8", "h57.6" ] ],
+    [ "esp:GND.2", "ultrasonic1:GND", "black", [ "h38.4", "v-163.2", "h105.6" ] ],
+    [ "esp:3V3", "rgb1:VCC", "orange", [ "h-28.65", "v220.8", "h268.8" ] ],
+    [ "esp:4", "rgb1:DIN", "purple", [ "h38.4", "v86.4", "h96" ] ],
+    [ "esp:GND.2", "rgb1:GND", "black", [ "h38.4", "v172.8", "h86.4" ] ]
+  ],
+  "dependencies": {}
+}
